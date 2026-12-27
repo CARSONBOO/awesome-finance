@@ -56,6 +56,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Bogleheads](https://www.bogleheads.org/) – Community and resources for long-term investing.
 - [Personal Capital](https://www.empower.com/) – Net worth tracking and retirement planning tools.
 - [AutoCat Compound Interest Calculator](https://autocatsol.com/dev/compound-interest-calculator.html) – Free in-browser compound interest calculator: a lump sum plus a monthly deposit, a year-by-year table and a CSV export, with no account and nothing sent.
+- [2026 Gig Worker Tax & Split-Mileage Calculator](https://five-buck-shop.pages.dev/2026-gig-worker-uber-doordash-tax-calculator/) – Free in-browser calculator for US Uber, Lyft, DoorDash, and Instacart drivers: splits 2026 business mileage at the two IRS standard rates (72.5 cents January–June, 76 cents July–December) and estimates self-employment tax and the Q4 estimated payment due January 15, 2027; no sign-up
 
 ## Corporate Finance
 
